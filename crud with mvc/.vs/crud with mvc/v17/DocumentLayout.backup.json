@@ -1,0 +1,201 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\nrg-foods\\crud with mvc\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{806210F7-34A6-43F2-9BE2-9BCA23EA6959}|crud with mvc\\crud with mvc.csproj|d:\\nrg-foods\\crud with mvc\\crud with mvc\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{806210F7-34A6-43F2-9BE2-9BCA23EA6959}|crud with mvc\\crud with mvc.csproj|solutionrelative:crud with mvc\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{806210F7-34A6-43F2-9BE2-9BCA23EA6959}|crud with mvc\\crud with mvc.csproj|d:\\nrg-foods\\crud with mvc\\crud with mvc\\views\\account\\myaccount.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{806210F7-34A6-43F2-9BE2-9BCA23EA6959}|crud with mvc\\crud with mvc.csproj|solutionrelative:crud with mvc\\views\\account\\myaccount.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{806210F7-34A6-43F2-9BE2-9BCA23EA6959}|crud with mvc\\crud with mvc.csproj|d:\\nrg-foods\\crud with mvc\\crud with mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{806210F7-34A6-43F2-9BE2-9BCA23EA6959}|crud with mvc\\crud with mvc.csproj|solutionrelative:crud with mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{806210F7-34A6-43F2-9BE2-9BCA23EA6959}|crud with mvc\\crud with mvc.csproj|d:\\nrg-foods\\crud with mvc\\crud with mvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{806210F7-34A6-43F2-9BE2-9BCA23EA6959}|crud with mvc\\crud with mvc.csproj|solutionrelative:crud with mvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{806210F7-34A6-43F2-9BE2-9BCA23EA6959}|crud with mvc\\crud with mvc.csproj|d:\\nrg-foods\\crud with mvc\\crud with mvc\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{806210F7-34A6-43F2-9BE2-9BCA23EA6959}|crud with mvc\\crud with mvc.csproj|solutionrelative:crud with mvc\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{806210F7-34A6-43F2-9BE2-9BCA23EA6959}|crud with mvc\\crud with mvc.csproj|d:\\nrg-foods\\crud with mvc\\crud with mvc\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{806210F7-34A6-43F2-9BE2-9BCA23EA6959}|crud with mvc\\crud with mvc.csproj|solutionrelative:crud with mvc\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\nrg-foods\\crud with mvc\\crud with mvc\\Migrations\\20251120052051_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:crud with mvc\\Migrations\\20251120052051_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{806210F7-34A6-43F2-9BE2-9BCA23EA6959}|crud with mvc\\crud with mvc.csproj|d:\\nrg-foods\\crud with mvc\\crud with mvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{806210F7-34A6-43F2-9BE2-9BCA23EA6959}|crud with mvc\\crud with mvc.csproj|solutionrelative:crud with mvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{806210F7-34A6-43F2-9BE2-9BCA23EA6959}|crud with mvc\\crud with mvc.csproj|d:\\nrg-foods\\crud with mvc\\crud with mvc\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{806210F7-34A6-43F2-9BE2-9BCA23EA6959}|crud with mvc\\crud with mvc.csproj|solutionrelative:crud with mvc\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{806210F7-34A6-43F2-9BE2-9BCA23EA6959}|crud with mvc\\crud with mvc.csproj|d:\\nrg-foods\\crud with mvc\\crud with mvc\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{806210F7-34A6-43F2-9BE2-9BCA23EA6959}|crud with mvc\\crud with mvc.csproj|solutionrelative:crud with mvc\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\nrg-foods\\crud with mvc\\crud with mvc\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "crud with mvc\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\nrg-foods\\crud with mvc\\crud with mvc\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "crud with mvc\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA2wCQAAAB/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-20T05:30:46.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MyAccount.cshtml",
+              "DocumentMoniker": "D:\\nrg-foods\\crud with mvc\\crud with mvc\\Views\\Account\\MyAccount.cshtml",
+              "RelativeDocumentMoniker": "crud with mvc\\Views\\Account\\MyAccount.cshtml",
+              "ToolTip": "D:\\nrg-foods\\crud with mvc\\crud with mvc\\Views\\Account\\MyAccount.cshtml",
+              "RelativeToolTip": "crud with mvc\\Views\\Account\\MyAccount.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-20T05:29:26.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\nrg-foods\\crud with mvc\\crud with mvc\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "crud with mvc\\Views\\Account\\Login.cshtml",
+              "ToolTip": "D:\\nrg-foods\\crud with mvc\\crud with mvc\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "crud with mvc\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-20T05:28:26.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\nrg-foods\\crud with mvc\\crud with mvc\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "crud with mvc\\Views\\Account\\Register.cshtml",
+              "ToolTip": "D:\\nrg-foods\\crud with mvc\\crud with mvc\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "crud with mvc\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-20T05:26:52.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\nrg-foods\\crud with mvc\\crud with mvc\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "crud with mvc\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\nrg-foods\\crud with mvc\\crud with mvc\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "crud with mvc\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAA0wDQAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T05:22:06.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\nrg-foods\\crud with mvc\\crud with mvc\\Program.cs",
+              "RelativeDocumentMoniker": "crud with mvc\\Program.cs",
+              "ToolTip": "D:\\nrg-foods\\crud with mvc\\crud with mvc\\Program.cs",
+              "RelativeToolTip": "crud with mvc\\Program.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAADwvycAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T05:19:17.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20251120052051_Initial.cs",
+              "DocumentMoniker": "D:\\nrg-foods\\crud with mvc\\crud with mvc\\Migrations\\20251120052051_Initial.cs",
+              "RelativeDocumentMoniker": "crud with mvc\\Migrations\\20251120052051_Initial.cs",
+              "ToolTip": "D:\\nrg-foods\\crud with mvc\\crud with mvc\\Migrations\\20251120052051_Initial.cs",
+              "RelativeToolTip": "crud with mvc\\Migrations\\20251120052051_Initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T05:20:51.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\nrg-foods\\crud with mvc\\crud with mvc\\appsettings.json",
+              "RelativeDocumentMoniker": "crud with mvc\\appsettings.json",
+              "ToolTip": "D:\\nrg-foods\\crud with mvc\\crud with mvc\\appsettings.json",
+              "RelativeToolTip": "crud with mvc\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-20T05:18:33.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\nrg-foods\\crud with mvc\\crud with mvc\\context\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "crud with mvc\\context\\AppDbContext.cs",
+              "ToolTip": "D:\\nrg-foods\\crud with mvc\\crud with mvc\\context\\AppDbContext.cs",
+              "RelativeToolTip": "crud with mvc\\context\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T05:12:19.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\nrg-foods\\crud with mvc\\crud with mvc\\Models\\User.cs",
+              "RelativeDocumentMoniker": "crud with mvc\\Models\\User.cs",
+              "ToolTip": "D:\\nrg-foods\\crud with mvc\\crud with mvc\\Models\\User.cs",
+              "RelativeToolTip": "crud with mvc\\Models\\User.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAuwBYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T05:10:42.709Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
